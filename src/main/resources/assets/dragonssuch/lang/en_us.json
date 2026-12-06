@@ -1,13 +1,5 @@
 {
-  "itemGroup.dragonssuch": "Example Mod Tab",
-  "block.dragonssuch.example_block": "Example Block",
-  "item.dragonssuch.example_item": "Example Item",
+  "item.dragonssuch.silver_ingot": "Silver ingot"
 
-  "dragonssuch.configuration.title": "Dragons&Such Configs",
-  "dragonssuch.configuration.section.dragonssuch.common.toml": "Dragons&Such Configs",
-  "dragonssuch.configuration.section.dragonssuch.common.toml.title": "Dragons&Such Configs",
-  "dragonssuch.configuration.items": "Item List",
-  "dragonssuch.configuration.logDirtBlock": "Log Dirt Block",
-  "dragonssuch.configuration.magicNumberIntroduction": "Magic Number Text",
-  "dragonssuch.configuration.magicNumber": "Magic Number"
+
 }
