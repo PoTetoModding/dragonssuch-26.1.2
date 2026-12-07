@@ -1,5 +1,11 @@
 {
-  "item.dragonssuch.silver_ingot": "Silver ingot"
-
+  "item.dragonssuch.silver_ingot": "Silver ingot",
+  "item.dragonssuch.raw_silver": "Raw silver",
+  "item.dragonssuch.silver_nugget": "Silver nugget",
+  "block.dragonssuch.silver_block": "Silver block",
+  "block.dragonssuch.deepslate_silver_ore": "Deepslate silver ore",
+  "block.dragonssuch.silver_ore": "Silver ore",
+  "block.dragonssuch.block_of_raw_silver": "Blok of raw silver",
+  "creativetab.dragonssuch.silver_items": "Silver Items"
 
 }

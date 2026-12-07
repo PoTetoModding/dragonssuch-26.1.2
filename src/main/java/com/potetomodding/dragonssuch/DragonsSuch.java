@@ -1,5 +1,7 @@
 package com.potetomodding.dragonssuch;
 
+import com.potetomodding.dragonssuch.ModTab.ModTab;
+import com.potetomodding.dragonssuch.block.ModBlocks;
 import com.potetomodding.dragonssuch.item.ModItems;
 import org.slf4j.Logger;
 
@@ -28,8 +30,10 @@ public class DragonsSuch {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
-        ModItems.register(modEventBus);
+        ModTab.register(modEventBus);
 
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
         NeoForge.EVENT_BUS.register(this);
         // Register the com.potetomodding.dragonssuch.item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -42,9 +46,6 @@ public class DragonsSuch {
     // Add the example block com.potetomodding.dragonssuch.item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
 
-        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.SILVERINGOT);
-        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
