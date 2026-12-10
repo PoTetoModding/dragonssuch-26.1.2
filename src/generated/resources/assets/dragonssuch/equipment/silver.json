@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dragonssuch:silver"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "dragonssuch:silver"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dragonssuch:silver"
+      }
+    ]
+  }
+}

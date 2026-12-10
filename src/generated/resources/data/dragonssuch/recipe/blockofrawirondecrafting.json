@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "silver",
+  "ingredients": [
+    "dragonssuch:block_of_raw_silver"
+  ],
+  "result": {
+    "count": 9,
+    "id": "dragonssuch:raw_silver"
+  }
+}

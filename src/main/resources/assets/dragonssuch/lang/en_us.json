@@ -6,6 +6,14 @@
   "block.dragonssuch.deepslate_silver_ore": "Deepslate silver ore",
   "block.dragonssuch.silver_ore": "Silver ore",
   "block.dragonssuch.block_of_raw_silver": "Blok of raw silver",
-  "creativetab.dragonssuch.silver_items": "Silver Items"
-
+  "creativetab.dragonssuch.silver_items": "Silver Items",
+  "creativetab.dragonssuch.silver_weapons": "Silver Weapons",
+  "creativetab.dragonssuch.silver_armor": "Silver Armor",
+  "item.dragonssuch.silver_sword": "Silver sword",
+  "item.dragonssuch.silver_axe": "Silver axe",
+  "item.dragonssuch.silver_spear": "Silver spear",
+  "item.dragonssuch.silver_helmet": "Silver helmet",
+  "item.dragonssuch.silver_chestplate": "Silver chestplate",
+  "item.dragonssuch.silver_leggings": "Silver leggings",
+  "item.dragonssuch.silver_boots": "Silver boots"
 }

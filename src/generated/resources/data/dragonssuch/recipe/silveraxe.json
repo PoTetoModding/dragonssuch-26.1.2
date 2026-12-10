@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "silver",
+  "key": {
+    "A": "dragonssuch:silver_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "AA",
+    "SA",
+    "S "
+  ],
+  "result": {
+    "id": "dragonssuch:silver_axe"
+  }
+}

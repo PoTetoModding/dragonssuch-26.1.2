@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 500,
+  "experience": 3.0,
+  "group": "silver",
+  "ingredient": "dragonssuch:block_of_raw_silver",
+  "result": {
+    "id": "dragonssuch:silver_block"
+  }
+}

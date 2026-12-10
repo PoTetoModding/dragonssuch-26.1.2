@@ -1,6 +1,7 @@
 package com.potetomodding.dragonssuch.datagen;
 
 import com.potetomodding.dragonssuch.DragonsSuch;
+import com.potetomodding.dragonssuch.ModTags;
 import com.potetomodding.dragonssuch.block.ModBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -31,6 +32,9 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.SILVER_BLOCK.get())
                 .add(ModBlocks.BLOCK_OF_RAW_SILVER.get());
+
+        tag(ModTags.Blocks.INCORRECT_FOR_SILVER)
+                .addTag(BlockTags.INCORRECT_FOR_DIAMOND_TOOL);
         
     }
 }

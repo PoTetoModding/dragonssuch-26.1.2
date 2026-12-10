@@ -28,6 +28,23 @@ public class ModTab {
                         output.accept(ModBlocks.DEEPSLATE_SILVER_ORE);
                         output.accept(ModBlocks.BLOCK_OF_RAW_SILVER);
                     }).build());
+    public static final Supplier<CreativeModeTab> SILVER_WEAPONS_TAB = MODTAB.register("silver_weapons_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.SILVER_SWORD.get()))
+                    .title(Component.translatable("creativetab.dragonssuch.silver_weapons"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept((ModItems.SILVER_SWORD));
+                        output.accept((ModItems.SILVER_AXE));
+                        output.accept((ModItems.SILVER_SPEAR));
+                    }).build());
+    public static final Supplier<CreativeModeTab> SILVER_ARMOR_TAB = MODTAB.register("silver_armor_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.SILVER_CHESTPLATE.get()))
+                    .title(Component.translatable("creativetab.dragonssuch.silver_armor"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept((ModItems.SILVER_HELMET));
+                        output.accept((ModItems.SILVER_CHESTPLATE));
+                        output.accept((ModItems.SILVER_LEGGINGS));
+                        output.accept((ModItems.SILVER_BOOTS));
+                    }).build());
 
 
     public static void register(IEventBus eventBus){
